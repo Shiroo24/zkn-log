@@ -1,7 +1,10 @@
 {
-  "latestVersionCode": 31,
-  "url": "https://github.com/Shiroo24/zkn-log/releases/download/v3.07/app-debug.apk",
+  "latestVersionCode": 32,
+  "url": "https://github.com/Shiroo24/zkn-log/releases/download/v3.08/app-debug.apk",
   "changelog": [
-    "MULTI BIN MUTASI"
+    "fix scanner kamera",
+    "fix drop paket",
+    "quick add qty scanner",
+    "add flashlight scanner"
   ]
 }
