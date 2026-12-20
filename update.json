@@ -1,10 +1,12 @@
 {
-  "latestVersionCode": 32,
-  "url": "https://github.com/Shiroo24/zkn-log/releases/download/v3.08/app-debug.apk",
+  "latestVersionCode": 33,
+  "url": "https://github.com/Shiroo24/zkn-log/releases/download/v3.09/app-debug.apk",
   "changelog": [
-    "fix scanner kamera",
-    "fix drop paket",
-    "quick add qty scanner",
-    "add flashlight scanner"
+    "fix alokasi po",
+    "fix done online",
+    "fix bin inquiry",
+    "fix data stock",
+    "fix mutasi stock",
+    "instock belum bisa"
   ]
 }
